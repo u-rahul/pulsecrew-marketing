@@ -1,0 +1,38 @@
+{                                                                             
+    "skill_name": "competitive-benchmarking",
+    "description": "Track competitor ads across Google & Meta platforms",       
+    "version": "1.0.0",                                                  
+    "author": "Pulsecrew Team",                                                 
+    "created_date": "2026-03-24",
+    "schedule": "0 9 * * *",                                                    
+    "timezone": "UTC",                                                          
+    "enabled": true,  
+    "platforms": {                                                              
+      "google_ads": {                                                           
+        "enabled": true,
+        "method": "web_scraping"                                                
+      },                        
+      "meta_ads": {                                                             
+        "enabled": true,
+        "method": "web_scraping",                                               
+        "note": "Requires Meta Ad Library verification"
+      }                                                
+    },                                                                          
+    "output": {
+      "directory": "data/outputs",                                              
+      "format": "csv",            
+      "timestamp_format": "YYYY-MM-DD_HH-MM-SS",
+      "naming": {                               
+        "google": "google_ads_{timestamp}.csv",                                 
+        "meta": "meta_ads_{timestamp}.csv"     
+      }                                                                         
+    },            
+    "fields": {                                                                 
+      "google": ["Company", "Ad Type", "Ad Title", "Ad Subtitle", "CTA", "Ad 
+  Copy", "Landing URL", "Found Date"],
+      "meta": ["Company", "Ad Type", "Ad Title", "Ad Copy", "CTA", "Landing     
+  URL", "Found Date"]
+    }                                                                           
+  }               
+
+
